@@ -1,0 +1,23 @@
+# Python virtual environment
+.venv/
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Airflow
+logs/
+airflow.cfg
+airflow.db
+
+# Environment variables
+.env
+
+# Artifacts (модель, метрики, deploy marker)
+artifacts/
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.vscode/
